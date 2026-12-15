@@ -98,7 +98,7 @@ Tips:
 In this step, you use a Groovy script that embeds a Java-based bind shell.
 
 Use this link to access the script:
-[https://github.com/vipa0z/groovy-rce-bindshell](https://github.com/vipa0z/groovy-rce-bindshell)
+[https://github.com/magev0/groovy-rce-bindshell](https://github.com/magev0/groovy-rce-bindshell)
 
 The script performs two main steps:
 
@@ -153,7 +153,7 @@ println "Wrote ${bytes.length} bytes to ${dest}"
 
 ### Dropping Larger Binaries
 
-Update: I wrote a dropper generator that creates script console code to drop tools, you can find it here: https://github.com/vipa0z/B64Dropper
+Update: I wrote a dropper generator that creates script console code to drop tools, you can find it here: https://github.com/magev0/B64Dropper
 
 example:
 generating dropper code for netcat:

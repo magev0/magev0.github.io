@@ -42,22 +42,19 @@ menu:
 
 links:
   - title: Github
-    url: https://github.com/vipa0z
+    url: https://github.com/magev0
     intro: "My Github account."
     icon: "fa fa-github"
 
-  - title: "Linkedin"
-    url: http://www.linkedin.com/in/abdomagdy00
-    intro: "My LinkedIn account."
-    icon: "fa fa-linkedin"
+
   - title: Email
     url: mailto:AbdelrahmanMagdy.contact@gmail.com
     intro: "My Email address."
     icon: "fa fa-envelope"
-  - title: X
-    url: https://x.com/vipa0z
-    intro: "My X account."
-    icon: "fa fa-twitter"
+  # - title: X
+  #   url: https://x.com/magev0
+  #   intro: "My X account."
+  #   icon: "fa fa-twitter"
 widgets:
   - search
   - category

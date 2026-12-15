@@ -123,11 +123,11 @@ menu:
 
 links:
   - title: twitter
-    url: https://x.com/vipa0z
+    url: https://x.com/magev0
     intro: ""
     icon: "fa fa-twitter"
   - title: github
-    url: https://github.com/vipa0z
+    url: https://github.com/magev0
     intro: ""
     icon: "fa fa-github"
 
