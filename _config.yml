@@ -3,9 +3,8 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: ScytheVipa0z
-description: vipa0z Blog - Documenting the mechanics of system failure through red team tactics, CTF writeups, malware analysis, and the path into deeper systems hacking.
-author: ScytheVipa0z
+title: M3GEV0
+description: "vipa00's Security blog!"
 language: en
 timezone: ""
 favicon: favicon.png
@@ -13,7 +12,7 @@ logo: favicon.png
 cover: favicon.png
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: https://vipa0z.github.io/
+url: https://magev0.github.io/
 root: /
 permalink: :year/:month/:day/:title/
 permalink_defaults:
@@ -112,8 +111,7 @@ ignore:
 
 # SEO Configuration
 seo:
-  site_title: vipa0z
-  site_description: Documenting the mechanics of system failure through red team tactics, CTF writeups, malware analysis, and the path into deeper systems hacking.
+  site_title: Magev0
   site_keywords: security, red team, CTF, malware analysis, hacking
   site_verification: {}
   add_url_slash: false
@@ -190,6 +188,6 @@ widget_tree:
 
 deploy:
   - type: git
-    repo: https://github.com/vipa0z/vipa0z.github.io
+    repo: https://github.com/magev0/magev0.github.io
     branch: main
   - type: url_submission

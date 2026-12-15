@@ -17,7 +17,7 @@ root             tty1                      Wed Jun 11 11:15:54 +0000 2025
 mrb3n            tty1                      Tue Sep  8 16:39:37 +0000 2020
 tomcat           pts/0    10.10.14.4       Mon Sep  7 18:06:06 +0000 2020
 barry            pts/0    10.10.14.3       Sun Sep  6 16:21:41 +0000 2020
-vipa0z      pts/0    10.10.14.60      Mon Jul 14 19:32:11 +0000 2025
+magev0      pts/0    10.10.14.60      Mon Jul 14 19:32:11 +0000 2025
 root             tty1                      Wed Jun 11 11:15:54 +0000 2025
 
 ```
@@ -61,7 +61,7 @@ uid=998(lxd) gid=100(users) groups=100(users)
 uid=112(mysql) gid=118(mysql) groups=118(mysql)
 uid=997(tomcat) gid=997(tomcat) groups=997(tomcat)
 uid=1001(barry) gid=1001(barry) groups=1001(barry),4(adm)
-uid=1002(vipa0z) gid=1002(vipa0z) groups=1002(vipa0z)
+uid=1002(magev0) gid=1002(magev0) groups=1002(magev0)
 
 
 
@@ -157,7 +157,7 @@ Loaded Modules:
 ```
 -] Location and contents (if accessible) of .bash_history file(s):
 /home/mrb3n/.bash_history
-/home/vipa0z/.bash_history
+/home/magev0/.bash_history
 id
 ls
 ls /var/www/html
