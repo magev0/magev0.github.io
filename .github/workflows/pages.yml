@@ -3,7 +3,8 @@ name: Pages
 on:
   push:
     branches:
-      - main # default branch
+      - source # default branch
+  workflow_dispatch:
 
 jobs:
   build:
